@@ -1,0 +1,8 @@
+*.xls
+*.pdf
+shapes
+
+.DS_Store
+.Rhistory
+Shapes/*
+Analises_Dissertacao.R
